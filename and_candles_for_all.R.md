@@ -6,7 +6,7 @@
 
 ## 🧩 Example
 
-![](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/main/images/candles_chart.png)
+![](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/master/images/candles_chart.png)
 
 ---
 
@@ -78,6 +78,6 @@ Use the section `####CHART SETTINGS####` in the script to customise appearance a
 
 There is an interactive version of the candles chart.
 
-![](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/main/images/candles_interactive_chart.png)
+![](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/master/images/candles_interactive_chart.png)
 
-You can look at working example in the ![and_candles_for_all_example.html](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/main/images/and_candles_for_all_example.html).
+You can look at working example in the ![and_candles_for_all_example.html](https://github.com/IncarnationOfBenjaminBreeg/VizWiz/blob/master/images/and_candles_for_all_example.html).
